@@ -5,6 +5,9 @@
 [View KuloNiku: Bowl Up! on Steam](https://store.steampowered.com/app/3357960/KuloNiku_Bowl_Up/)
 · [Version française](README.md)
 
+> [!IMPORTANT]
+> **The full game is available in French without a patch.** Since the [official November 25, 2026 update](https://steamcommunity.com/games/3357960/announcements/detail/679641571029681309), just update the game on Steam and select **Français** in its settings. The community patch remains available for the demo and compatible older versions.
+
 ![Tests](https://github.com/Le-Moulin/KuloNiku-FR/actions/workflows/ci.yml/badge.svg)
 ![macOS tested](https://img.shields.io/badge/macOS-tested-2ea44f)
 ![Windows tested](https://img.shields.io/badge/Windows-tested-2ea44f)
@@ -12,10 +15,10 @@
 
 ![KuloNiku: Bowl Up! home screen translated into French](docs/assets/kuloniku-fr-home.jpg)
 
-KuloNiku FR brings French to both the demo and the full game. It is free,
-unofficial, and does not contain any complete game file.
+KuloNiku FR is a free community patch for the demo and compatible older versions
+of the game. It is unofficial and contains no complete game files.
 
-## Install the patch
+## Install the community patch
 
 Download the installer for your device — Windows, macOS, or Steam Deck — from
 the [KuloNiku FR releases
@@ -108,8 +111,7 @@ compatibility notes, translation quality, and technical information.
 
 _KuloNiku: Bowl Up!_, its text, artwork, and trademarks belong to their rights
 holders, including Gambir Studio and Raw Fury. This project is neither affiliated
-with nor endorsed by them. It will be removed or archived upon request or if an
-official French localization is released.
+with nor endorsed by them. It will be removed or archived upon request.
 
 ## Other community translations
 
