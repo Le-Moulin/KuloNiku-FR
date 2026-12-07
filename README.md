@@ -5,6 +5,9 @@
 [Voir KuloNiku: Bowl Up! sur Steam](https://store.steampowered.com/app/3357960/KuloNiku_Bowl_Up/)
 · [README English version](README.en.md)
 
+> [!IMPORTANT]
+> **Le jeu complet est disponible en français sans patch.** Depuis la [mise à jour officielle du 25 novembre 2026](https://steamcommunity.com/games/3357960/announcements/detail/679641571029681309), il suffit de mettre le jeu à jour sur Steam et de choisir **Français** dans ses paramètres. Le patch communautaire reste disponible pour la démo et les anciennes versions compatibles.
+
 ![Tests](https://github.com/Le-Moulin/KuloNiku-FR/actions/workflows/ci.yml/badge.svg)
 ![macOS testé](https://img.shields.io/badge/macOS-test%C3%A9-2ea44f)
 ![Windows testé](https://img.shields.io/badge/Windows-test%C3%A9-2ea44f)
@@ -12,10 +15,11 @@
 
 ![Accueil de KuloNiku: Bowl Up! traduit en français](docs/assets/kuloniku-fr-home.jpg)
 
-KuloNiku FR permet de jouer en français à la démo et au jeu complet. Le projet
-est gratuit, non officiel et ne contient aucun fichier complet du jeu.
+KuloNiku FR est un patch communautaire gratuit pour la démo et les anciennes
+versions compatibles du jeu. Il est non officiel et ne contient aucun fichier
+complet du jeu.
 
-## Installer le patch
+## Installer le patch communautaire
 
 Téléchargez l’installateur correspondant à votre appareil — Windows, macOS ou
 Steam Deck — sur la [page des releases de KuloNiku
@@ -128,8 +132,7 @@ faire un don libre à l’association Le Moulin Computer Club :
 
 _KuloNiku: Bowl Up!_, ses textes, visuels et marques appartiennent à leurs ayants
 droit, notamment Gambir Studio et Raw Fury. Ce projet n’est ni affilié ni
-approuvé par eux. Il sera retiré ou archivé à leur demande ou si une traduction
-française officielle paraît.
+approuvé par eux. Il sera retiré ou archivé à leur demande.
 
 ## Autres traductions communautaires
 
